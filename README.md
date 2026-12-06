@@ -23,7 +23,7 @@
 ---
 ## 🚀 About Me
 
-I'm an AI Full-Stack Developer **AI Full-Stack Developer** focused on building modern, scalable, secure, and high-performance web applications. I work across the frontend and backend using **React.js, Next.js, TypeScript, Node.js, Express.js, Prisma ORM, PostgreSQL, MongoDB, and Redis**.
+I'm an **AI Full-Stack Developer** focused on building modern, scalable, secure, and high-performance web applications. I work across the frontend and backend using **React.js, Next.js, TypeScript, Node.js, Express.js, Prisma ORM, PostgreSQL, MongoDB, and Redis**.
 
 I enjoy turning ideas into production-ready applications with clean architecture, intuitive UI/UX, reliable APIs, and well-structured databases. I am continuously improving my skills in **AI engineering, backend architecture, system design, and scalable application development**.
 
