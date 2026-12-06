@@ -2,7 +2,7 @@
 
 <!-- Dynamic Header Banner -->
 <p align="center">
-  <a href="https://github.com/armanhossain-atunu">
+  <a href="https://github.com/armanhossainatunu">
     <img 
       src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=240&section=header&text=Arman%20Hossain%20Atunu&fontSize=40&fontAlignY=34&desc=AI%20Full-Stack%20Developer%20%7C%20React%20%E2%80%A2%20Node.js%20%E2%80%A2%20Prisma%20%E2%80%A2%20PostgreSQL%20%E2%80%A2%20Express%20%E2%80%A2%20MongoDB&descSize=14&descAlignY=58&fontColor=ffffff" 
       alt="Arman Hossain Atunu Header Banner" 
