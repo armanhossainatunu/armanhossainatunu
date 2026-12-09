@@ -76,11 +76,7 @@ I enjoy turning ideas into production-ready applications with clean architecture
 
 ## 🔥 Contribution Graph
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/armanhossainatunu" alt="Arman's GitHub Contribution Graph" width="100%" />
-</p>
-
-
+![Arman's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=armanhossainatunu&theme=tokyo-night)
 
 ## 📫 Let's Connect
 
