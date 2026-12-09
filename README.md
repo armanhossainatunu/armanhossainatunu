@@ -70,14 +70,17 @@ I enjoy turning ideas into production-ready applications with clean architecture
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,openai" />
+  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Vector_Database-0B7285?style=for-the-badge" />
 </p>
-
 
 
 
 ## 🔥 Contribution Graph
 
-![Arman's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=armanhossain-atunu&theme=tokyo-night)
+![Arman's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=armanhossainatunu&theme=tokyo-night)
 
 
 
