@@ -69,11 +69,11 @@ I enjoy turning ideas into production-ready applications with clean architecture
 <h3>🧠 AI & Development</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,openai" />
-  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Vector_Database-0B7285?style=for-the-badge" />
+  <!-- <img src="https://skillicons.dev/icons?i=python,openai" /> -->
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="48" />
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" />
+  <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-8A2BE2?style=for-the-badge" />
 </p>
 
 
