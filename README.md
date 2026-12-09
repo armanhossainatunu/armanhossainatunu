@@ -39,32 +39,38 @@ I enjoy turning ideas into production-ready applications with clean architecture
 - 📈 Focused on performance, scalability, & clean code
 - 🌱 Continuously improving **my system design, backend architecture, & AI engineering skills**
 
+<h2 align="start">🛠️ Tech Stack</h2>
 
-## 🛠️ Tech Stack
+<h3>🎨 Frontend</h3>
 
-### 🎨 Frontend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite" />
+</p>
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite)" />
-\</p>
+<h3>⚙️ Backend</h3>
 
-### ⚙️ Backend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,ts" />
+</p>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs,express,ts](https://skillicons.dev/icons?i=nodejs,express,ts)" /> \</p>
+<h3>🗄️ Database & ORM</h3>
 
-### 🗄️ Database & ORM
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,redis" />
+</p>
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,prisma,redis](https://skillicons.dev/icons?i=postgres,mongodb,prisma,redis)" />
-\</p>
+<h3>☁️ Tools & Deployment</h3>
 
-### ☁️ Tools & Deployment
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,netlify,firebase" />
+</p>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,netlify,firebase](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,netlify,firebase)" /> \</p>
+<h3>🧠 AI & Development</h3>
 
-### 🧠 AI, LLM & Automation
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,langchain,n8n,OpenRouter" />
+</p>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,openai](https://skillicons.dev/icons?i=python,openai)" height="48" alt="Python and OpenAI" />   \<img src="[https://cdn.simpleicons.org/langchain/1C3C3C](https://cdn.simpleicons.org/langchain/1C3C3C)" height="48" alt="LangChain" />   \<img src="[https://cdn.simpleicons.org/n8n/EA4B71](https://cdn.simpleicons.org/n8n/EA4B71)" height="48" alt="n8n" />   \<img src="[https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logoColor=white](https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge\&logoColor=white)" height="28" alt="OpenRouter" />   \<img src="[https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-8A2BE2?style=for-the-badge](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-8A2BE2?style=for-the-badge)" height="28" alt="RAG" /> \</p>
 
 
 
