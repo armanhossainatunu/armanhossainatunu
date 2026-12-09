@@ -76,7 +76,9 @@ I enjoy turning ideas into production-ready applications with clean architecture
 
 ## 🔥 Contribution Graph
 
-![Arman's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=armanhossainatunu&theme=tokyo-night)
+<p align="center">
+  <img src="https://ghchart.rshah.org/armanhossainatunu" alt="Arman's GitHub Contribution Graph" width="100%" />
+</p>
 
 
 
